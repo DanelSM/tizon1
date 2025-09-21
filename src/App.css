@@ -1,38 +1,108 @@
-.App {
+/* Fondo general con gradiente cálido */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #f8c291 0%, #f6b093 40%, #f5d6a2 100%);
+  color: #333;
+}
+
+/* Contenedor general */
+.menu-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Encabezado */
+.header {
   text-align: center;
+  background: rgba(192, 57, 43, 0.9);
+  color: #fff;
+  padding: 25px 15px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header h1 {
+  margin: 0;
+  font-size: 2.2rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.header p {
+  margin: 8px 0 0;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* Grid de secciones */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Tarjetas de categoría */
+.category {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  backdrop-filter: blur(4px);
+}
+
+.category h2 {
+  background: #e67e22;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 0 0 12px 0;
+  font-size: 1.3rem;
+}
+
+.category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 1rem;
+}
+
+.category li:last-child {
+  border-bottom: none;
+}
+
+/* Pie de página */
+.footer {
+  text-align: center;
+  margin-top: 35px;
+  color: #fff;
+  font-size: 0.95rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* ✅ Responsive ajustes extra */
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.7rem;
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  .header p {
+    font-size: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+  .category h2 {
+    font-size: 1.1rem;
+    padding: 8px;
+  }
+  .category li {
+    font-size: 0.95rem;
+    padding: 6px 0;
+  }
+  .menu-wrapper {
+    padding: 15px;
   }
 }

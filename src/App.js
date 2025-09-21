@@ -1,23 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import Menu from "./Menu";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="menu-wrapper">
+      <header className="header">
+        <h1>Asadero El Tizón Llanero</h1>
       </header>
+
+      {/* Aquí se renderiza el componente separado */}
+      <Menu />
+
+      <footer className="footer">
+        <p> Bogotá – Colombia</p>
+      </footer>
     </div>
   );
 }
